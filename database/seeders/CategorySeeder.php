@@ -1,0 +1,28 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class CategorySeeder extends Seeder
+{
+    public function run(): void
+    {
+        DB::table('categories')->insert([
+            'Name' => 'Concertos',
+        ]);
+
+        DB::table('categories')->insert([
+            'Name' => 'Festivais',
+        ]);
+
+        DB::table('categories')->insert([
+            'Name' => 'Teatro',
+        ]);
+
+        DB::table('categories')->insert([
+            'Name' => 'Desporto',
+        ]);
+    }
+}
